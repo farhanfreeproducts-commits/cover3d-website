@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COVER3D IN INK LLC | Premium Commercial Printing & 3D Cover Designs</title>
+  <meta name="description" content="COVER3D IN INK LLC offers premium commercial printing, 3D cover printing, packaging, and custom designs in Port St. Lucie, FL.">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.cover3dinink.com/">
+  <meta property="og:title" content="COVER3D IN INK LLC | Premium Commercial Printing & 3D Cover Designs">
+  <meta property="og:description" content="COVER3D IN INK LLC offers premium commercial printing, 3D cover printing, packaging, and custom designs in Port St. Lucie, FL.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1598424911804-0ee21fb4ce52?q=80&w=1200&auto=format&fit=crop">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://www.cover3dinink.com/">
+  <meta property="twitter:title" content="COVER3D IN INK LLC | Premium Commercial Printing & 3D Cover Designs">
+  <meta property="twitter:description" content="COVER3D IN INK LLC offers premium commercial printing, 3D cover printing, packaging, and custom designs in Port St. Lucie, FL.">
+  <meta property="twitter:image" content="https://images.unsplash.com/photo-1598424911804-0ee21fb4ce52?q=80&w=1200&auto=format&fit=crop">
+  
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  
+  <!-- Schema.org Organization & Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "COVER3D IN INK LLC",
+        "url": "https://www.cover3dinink.com",
+        "logo": "https://www.cover3dinink.com/assets/logo.png",
+        "foundingDate": "2022-08-12",
+        "founder": {
+          "@type": "Person",
+          "name": "Nicholas Rivera"
+        }
+      },
+      {
+        "@type": "LocalBusiness",
+        "name": "COVER3D IN INK LLC",
+        "image": "https://images.unsplash.com/photo-1598424911804-0ee21fb4ce52?q=80&w=1200&auto=format&fit=crop",
+        "url": "https://www.cover3dinink.com",
+        "telephone": "+15551234567",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2152 SW IMPORT DR",
+          "addressLocality": "PORT ST. LUCIE",
+          "addressRegion": "FL",
+          "postalCode": "34953",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 27.273,
+          "longitude": -80.358
+        },
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    /* Hero Section specific styles */
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 700px;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(rgba(31, 41, 55, 0.8), rgba(31, 41, 55, 0.9)), url('assets/hero_printing.png') center/cover no-repeat fixed;
+      color: var(--light);
+    }
+    
+    .hero-content {
+      max-width: 800px;
+      position: relative;
+      z-index: 10;
+    }
+    
+    .hero-subtitle {
+      font-size: 1.125rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--accent);
+      margin-bottom: 20px;
+      display: inline-block;
+      font-weight: 600;
+    }
+    
+    .hero h1 {
+      font-size: 4.5rem;
+      color: var(--light);
+      margin-bottom: 24px;
+      line-height: 1.1;
+    }
+    
+    .hero p {
+      font-size: 1.25rem;
+      margin-bottom: 40px;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 600px;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+    }
+    
+    .hero-btn-outline {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(5px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: var(--light);
+    }
+    .hero-btn-outline:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Features */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: -80px;
+      position: relative;
+      z-index: 20;
+    }
+    
+    .feature-card {
+      padding: 40px 30px;
+      border-radius: var(--radius-lg);
+      text-align: center;
+      transition: var(--transition);
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-10px);
+    }
+    
+    .feature-icon {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: rgba(11, 92, 173, 0.1);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      margin: 0 auto 24px;
+    }
+
+    /* About Preview */
+    .about-preview {
+      display: flex;
+      align-items: center;
+      gap: 60px;
+      padding: 100px 0;
+    }
+    .about-img {
+      flex: 1;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+    .about-text {
+      flex: 1;
+    }
+    
+    /* Services Preview */
+    .services-bg {
+      background-color: var(--light);
+      padding: 100px 0;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 40px;
+    }
+    .service-card {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+      background: var(--background);
+    }
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-hover);
+    }
+    .service-img {
+      height: 240px;
+      background-size: cover;
+      background-position: center;
+    }
+    .service-content {
+      padding: 30px;
+    }
+    .service-content h3 {
+      margin-bottom: 12px;
+    }
+    
+    /* CTA */
+    .cta-section {
+      padding: 100px 0;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: var(--light);
+      text-align: center;
+    }
+    .cta-section h2 {
+      color: var(--light);
+      font-size: 3rem;
+      margin-bottom: 24px;
+    }
+    
+    /* Product Cards */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .product-card {
+      background: var(--light);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      position: relative;
+    }
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+    }
+    .product-img {
+      height: 250px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    .product-badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--primary);
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 0.8rem;
+      font-weight: 600;
+      backdrop-filter: blur(4px);
+    }
+    .product-info {
+      padding: 24px;
+    }
+    .product-title {
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+    }
+    .product-desc {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .product-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--border-color);
+      padding-top: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="transparent-nav">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="ph ph-cube"></i> COVER3D <span>IN INK</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#annual-report">Annual Report</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-accent">Request Quote</a>
+      <button class="mobile-menu-btn"><i class="ph ph-list"></i></button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-content animate-fade-up">
+        <span class="hero-subtitle">Premium Printing Solutions</span>
+        <h1>Elevate Your Brand With 3D Cover Ink.</h1>
+        <p>COVER3D IN INK LLC provides state-of-the-art commercial printing, large format production, and custom 3D packaging designs that captivate and inspire.</p>
+        <div class="hero-btns">
+          <a href="services.html" class="btn btn-primary">Our Services <i class="ph ph-arrow-right"></i></a>
+          <a href="contact.html" class="btn hero-btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features (Overlapping Hero) -->
+  <section>
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card glass">
+          <div class="feature-icon"><i class="ph ph-printer"></i></div>
+          <h3>Commercial Printing</h3>
+          <p>High-volume, premium quality printing for businesses of all sizes.</p>
+        </div>
+        <div class="feature-card glass">
+          <div class="feature-icon"><i class="ph ph-cube-transparent"></i></div>
+          <h3>3D Cover Design</h3>
+          <p>Innovative dimensional packaging and covers that stand out on any shelf.</p>
+        </div>
+        <div class="feature-card glass">
+          <div class="feature-icon"><i class="ph ph-paint-brush"></i></div>
+          <h3>Brand Identity</h3>
+          <p>Comprehensive design and material solutions to elevate your brand presence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Preview -->
+  <section id="about" class="about-preview container animate-fade-up">
+    <div class="about-img">
+      <img src="assets/hero_printing.png" alt="COVER3D Printing Facility">
+    </div>
+    <div class="about-text">
+      <span class="text-accent" style="font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">About COVER3D IN INK</span>
+      <h2 style="font-size: 2.5rem; margin: 16px 0;">Setting the Standard in Premium Print Quality</h2>
+      <p style="margin-bottom: 24px; color: var(--text-muted);">Founded in Port St. Lucie, FL, COVER3D IN INK LLC represents the intersection of cutting-edge technology and artisanal craftsmanship. Our state-of-the-art facility handles everything from custom 3D album covers to large-scale commercial printing.</p>
+      <ul style="margin-bottom: 32px; display: flex; flex-direction: column; gap: 12px; color: var(--dark);">
+        <li><i class="ph ph-user text-primary" style="margin-right: 8px; font-size: 1.2rem; vertical-align: middle;"></i> <strong>Owner Name:</strong> Nicholas Rivera</li>
+        <li><i class="ph ph-briefcase text-primary" style="margin-right: 8px; font-size: 1.2rem; vertical-align: middle;"></i> <strong>Title:</strong> Manager</li>
+        <li><i class="ph ph-buildings text-primary" style="margin-right: 8px; font-size: 1.2rem; vertical-align: middle;"></i> <strong>Entity Name:</strong> COVER3D IN INK LLC</li>
+        <li><i class="ph ph-hash text-primary" style="margin-right: 8px; font-size: 1.2rem; vertical-align: middle;"></i> <strong>Document Number:</strong> L22000355898</li>
+        <li><i class="ph ph-identification-card text-primary" style="margin-right: 8px; font-size: 1.2rem; vertical-align: middle;"></i> <strong>FEI Number:</strong> 88-3726605</li>
+      </ul>
+      <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+        <a href="about.html" class="btn btn-outline">Learn More About Us</a>
+        <a href="assets/annual_report_2026.pdf" target="_blank" class="btn btn-primary"><i class="ph ph-file-pdf"></i> View Annual Report</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Preview -->
+  <section id="services" class="services-bg">
+    <div class="container">
+      <div class="section-header animate-fade-up">
+        <h2 class="section-title">Our Capabilities</h2>
+        <p class="section-subtitle">Discover a comprehensive suite of premium custom mobile covers and protective pouches tailored for modern smartphones.</p>
+      </div>
+      
+      <div class="services-grid animate-fade-up">
+        <div class="service-card">
+          <div class="service-img" style="background-image: url('assets/iphone17_pro_max_case.png');"></div>
+          <div class="service-content">
+            <h3>iPhone Back Covers</h3>
+            <p class="text-muted">Custom textured 3D printed back covers for Apple iPhone, featuring shockproof edges, sleek fits, and premium materials.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img" style="background-image: url('assets/samsung_s26_ultra_case.png');"></div>
+          <div class="service-content">
+            <h3>Samsung Back Covers</h3>
+            <p class="text-muted">Premium rigid back covers perfectly designed for Samsung Galaxy models, with military-grade drop protection.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img" style="background-image: url('assets/leather_wallet_case.png');"></div>
+          <div class="service-content">
+            <h3>Custom Mobile Pouches</h3>
+            <p class="text-muted">Universal fit luxury leather pouches suitable for all major smartphone models, ensuring maximum protection and style.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Popular Mobile Back Covers & Pouches -->
+  <section id="products" class="section-padding" style="background-color: var(--background);">
+    <div class="container">
+      <div class="section-header animate-fade-up">
+        <h2 class="section-title">Mobile Back Covers & Pouches</h2>
+        <p class="section-subtitle">Discover our premium range of 3D printed back covers and custom leather pouches for all mobile models, including Apple iPhone and Samsung Galaxy.</p>
+      </div>
+      
+      <div class="products-grid animate-fade-up">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/iphone17_pro_max_case.png');">
+            <span class="product-badge">iPhone 17</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">iPhone 17 Pro Max Leather Case</h3>
+            <p class="product-desc">Ultra-premium textured leather back cover tailored for the new iPhone 17 Pro Max triple-lens system.</p>
+            <div class="product-footer">
+              <span class="text-primary font-weight-bold">Custom Quote</span>
+              <a href="contact.html" style="color: var(--accent); font-weight: 500;">Inquire <i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/iphone16_silicone_case.png');">
+            <span class="product-badge">iPhone 17</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">iPhone 17 Pro Matte Silicone</h3>
+            <p class="product-desc">Sleek midnight blue silicone back cover providing a minimalist aesthetic and supreme grip.</p>
+            <div class="product-footer">
+              <span class="text-primary font-weight-bold">Custom Quote</span>
+              <a href="contact.html" style="color: var(--accent); font-weight: 500;">Inquire <i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/clear_mag_case.png');">
+            <span class="product-badge">iPhone 16</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">iPhone 16 Pro Max MagSafe Clear</h3>
+            <p class="product-desc">Crystal clear back cover with integrated magnetic ring for seamless wireless charging and accessories.</p>
+            <div class="product-footer">
+              <span class="text-primary font-weight-bold">Custom Quote</span>
+              <a href="contact.html" style="color: var(--accent); font-weight: 500;">Inquire <i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/iphone16_silicone_case.png');">
+            <span class="product-badge">iPhone 16</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">iPhone 16 Midnight Cover</h3>
+            <p class="product-desc">Premium soft-touch matte back cover designed exclusively for the iPhone 16 profile.</p>
+            <div class="product-footer">
+              <span class="text-primary font-weight-bold">Custom Quote</span>
+              <a href="contact.html" style="color: var(--accent); font-weight: 500;">Inquire <i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/samsung_s26_ultra_case.png');">
+            <span class="product-badge">Samsung Galaxy</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Samsung S26 Ultra Carbon Fiber</h3>
+            <p class="product-desc">Rugged carbon fiber back cover for the Galaxy S26 Ultra with individual lens protection rings.</p>
+            <div class="product-footer">
+              <span class="text-primary font-weight-bold">Custom Quote</span>
+              <a href="contact.html" style="color: var(--accent); font-weight: 500;">Inquire <i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/samsung_s26_ultra_case.png');">
+            <span class="product-badge">Samsung Galaxy</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Samsung S26 Rugged Armor</h3>
+            <p class="product-desc">Heavy-duty shockproof back cover featuring military-grade drop protection for the Galaxy S26.</p>
+            <div class="product-footer">
+              <span class="text-primary font-weight-bold">Custom Quote</span>
+              <a href="contact.html" style="color: var(--accent); font-weight: 500;">Inquire <i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/samsung_fold_case.png');">
+            <span class="product-badge">Galaxy Z Series</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Galaxy Z Fold 7 Kevlar Case</h3>
+            <p class="product-desc">Ultra-thin Kevlar back cover designed specifically for the folding mechanism of the Z Fold 7.</p>
+            <div class="product-footer">
+              <span class="text-primary font-weight-bold">Custom Quote</span>
+              <a href="contact.html" style="color: var(--accent); font-weight: 500;">Inquire <i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/samsung_fold_case.png');">
+            <span class="product-badge">Galaxy Z Series</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Galaxy Z Flip 7 Slim Cover</h3>
+            <p class="product-desc">Precision-engineered dual-piece back cover for the Galaxy Z Flip 7 with an elegant matte finish.</p>
+            <div class="product-footer">
+              <span class="text-primary font-weight-bold">Custom Quote</span>
+              <a href="contact.html" style="color: var(--accent); font-weight: 500;">Inquire <i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 9 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/leather_wallet_case.png');">
+            <span class="product-badge">Mobile Pouch</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Executive Leather Wallet Case</h3>
+            <p class="product-desc">Genuine embossed leather wallet flip cover featuring card slots and a premium luxury aesthetic.</p>
+            <div class="product-footer">
+              <span class="text-primary font-weight-bold">Custom Quote</span>
+              <a href="contact.html" style="color: var(--accent); font-weight: 500;">Inquire <i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 10 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/leather_wallet_case.png');">
+            <span class="product-badge">Mobile Pouch</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Universal Leather Flip Pouch</h3>
+            <p class="product-desc">Elegant and protective leather pouch suitable for large flagship devices including Pro Max and Ultra models.</p>
+            <div class="product-footer">
+              <span class="text-primary font-weight-bold">Custom Quote</span>
+              <a href="contact.html" style="color: var(--accent); font-weight: 500;">Inquire <i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 11 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/clear_mag_case.png');">
+            <span class="product-badge">Universal</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Premium Magnetic Ring Cover</h3>
+            <p class="product-desc">Universal transparent back cover with enhanced corner bumpers and a built-in magnetic charging ring.</p>
+            <div class="product-footer">
+              <span class="text-primary font-weight-bold">Custom Quote</span>
+              <a href="contact.html" style="color: var(--accent); font-weight: 500;">Inquire <i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 12 -->
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/iphone17_pro_max_case.png');">
+            <span class="product-badge">Custom 3D</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Bespoke 3D Printed Cover</h3>
+            <p class="product-desc">Fully customized back cover featuring raised 3D textures and branding tailored to your exact specifications.</p>
+            <div class="product-footer">
+              <span class="text-primary font-weight-bold">Custom Quote</span>
+              <a href="contact.html" style="color: var(--accent); font-weight: 500;">Inquire <i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center" style="margin-top: 40px;">
+        <a href="products.html" class="btn btn-outline">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section animate-fade-up">
+    <div class="container">
+      <h2>Ready to Bring Your Vision to Life?</h2>
+      <p style="font-size: 1.25rem; margin-bottom: 40px; max-width: 700px; margin-inline: auto;">Partner with COVER3D IN INK LLC to elevate your brand's physical presence with our premium commercial printing solutions.</p>
+      <a href="contact.html" class="btn btn-accent" style="padding: 16px 36px; font-size: 1.125rem;">Request a Quote Today <i class="ph ph-paper-plane-right"></i></a>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-header animate-fade-up">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Find answers to common questions about our premium printing processes and capabilities.</p>
+      </div>
+      <div class="animate-fade-up" style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px;">
+        <div class="glass" style="padding: 24px; border-radius: var(--radius-md);">
+          <h3 style="margin-bottom: 8px; font-size: 1.25rem;"><i class="ph ph-question text-primary"></i> What is your typical turnaround time?</h3>
+          <p class="text-muted">Turnaround times vary depending on the complexity of the project. Standard commercial printing takes 3-5 business days, while custom 3D covers and premium packaging may take 10-15 business days.</p>
+        </div>
+        <div class="glass" style="padding: 24px; border-radius: var(--radius-md);">
+          <h3 style="margin-bottom: 8px; font-size: 1.25rem;"><i class="ph ph-question text-primary"></i> Do you offer design services?</h3>
+          <p class="text-muted">Yes, our in-house design team specializes in creating custom artwork tailored specifically for our 3D printing and premium packaging capabilities.</p>
+        </div>
+        <div class="glass" style="padding: 24px; border-radius: var(--radius-md);">
+          <h3 style="margin-bottom: 8px; font-size: 1.25rem;"><i class="ph ph-question text-primary"></i> Can you handle large volume commercial orders?</h3>
+          <p class="text-muted">Absolutely. Our state-of-the-art facility in Port St. Lucie is equipped with advanced machinery capable of handling high-volume commercial print runs with flawless consistency.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Gallery -->
+  <section id="gallery" class="section-padding">
+    <div class="container">
+      <div class="section-header animate-fade-up">
+        <h2 class="section-title">Project Gallery</h2>
+        <p class="section-subtitle">A showcase of our finest mobile covers, custom designs, and premium accessories.</p>
+      </div>
+      <div class="products-grid animate-fade-up">
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/iphone17_pro_max_case.png');"></div>
+        </div>
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/samsung_s26_ultra_case.png');"></div>
+        </div>
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('assets/leather_wallet_case.png');"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Annual Report -->
+  <section id="annual-report" class="section-padding" style="background-color: var(--background);">
+    <div class="container">
+      <div class="section-header animate-fade-up">
+        <h2 class="section-title">Annual Report 2026</h2>
+        <p class="section-subtitle">Official state filing documentation detailing our corporate structure and standing for the 2026 fiscal year.</p>
+      </div>
+      <div class="animate-fade-up text-center" style="background: var(--light); padding: 50px 40px; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); max-width: 700px; margin: 0 auto; text-align: center;">
+        <i class="ph ph-file-pdf" style="font-size: 64px; color: var(--primary); margin-bottom: 20px;"></i>
+        <h3 style="font-size: 1.5rem; margin-bottom: 16px;">2026 Florida LLC Annual Report</h3>
+        <p style="color: var(--text-muted); margin-bottom: 32px;">Access the official document containing our corporate details, incorporation information, and management structure.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="assets/annual_report_2026.pdf" target="_blank" class="btn btn-primary"><i class="ph ph-eye"></i> View Document</a>
+          <a href="assets/annual_report_2026.pdf" download class="btn btn-outline"><i class="ph ph-download-simple"></i> Download PDF</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <div class="section-header animate-fade-up">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">We're ready to discuss your custom mobile cover or pouch project.</p>
+      </div>
+      <div class="contact-wrapper animate-fade-up" style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 50px;">
+        <div class="contact-info-cards" style="display: flex; flex-direction: column; gap: 24px;">
+          <div class="contact-card glass" style="padding: 24px; border-radius: var(--radius-md); display: flex; gap: 16px;">
+            <div style="color: var(--primary); font-size: 32px;"><i class="ph ph-buildings"></i></div>
+            <div>
+              <h3 style="margin-bottom: 8px;">Headquarters</h3>
+              <p class="text-muted">COVER3D IN INK LLC<br>2152 SW IMPORT DR<br>PORT ST. LUCIE, FL 34953</p>
+            </div>
+          </div>
+          <div class="contact-card glass" style="padding: 24px; border-radius: var(--radius-md); display: flex; gap: 16px;">
+            <div style="color: var(--primary); font-size: 32px;"><i class="ph ph-phone-call"></i></div>
+            <div>
+              <h3 style="margin-bottom: 8px;">Contact Details</h3>
+              <p class="text-muted">Phone: +16469188265<br>Email: admin@cover3dinink.com</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass" style="padding: 40px; border-radius: var(--radius-lg);">
+          <h2 style="margin-bottom: 24px;">Send us a Message</h2>
+          <form action="#" method="POST" style="display: flex; flex-direction: column; gap: 16px;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+              <input type="text" placeholder="First Name" required style="padding: 12px; border-radius: 8px; border: 1px solid var(--border-color); width: 100%; box-sizing: border-box; background: var(--background);">
+              <input type="text" placeholder="Last Name" required style="padding: 12px; border-radius: 8px; border: 1px solid var(--border-color); width: 100%; box-sizing: border-box; background: var(--background);">
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+              <input type="email" placeholder="Email Address" required style="padding: 12px; border-radius: 8px; border: 1px solid var(--border-color); width: 100%; box-sizing: border-box; background: var(--background);">
+              <input type="tel" placeholder="Phone Number" style="padding: 12px; border-radius: 8px; border: 1px solid var(--border-color); width: 100%; box-sizing: border-box; background: var(--background);">
+            </div>
+            <textarea placeholder="Project Details" rows="4" required style="padding: 12px; border-radius: 8px; border: 1px solid var(--border-color); width: 100%; box-sizing: border-box; background: var(--background);"></textarea>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section style="padding: 80px 0; background-color: var(--dark); color: var(--light); text-align: center;">
+    <div class="container animate-fade-up">
+      <div style="font-size: 48px; color: var(--accent); margin-bottom: 16px;"><i class="ph ph-envelope-simple-open"></i></div>
+      <h2 style="margin-bottom: 16px; color: var(--light);">Subscribe to Our Newsletter</h2>
+      <p style="color: #9CA3AF; margin-bottom: 32px; max-width: 600px; margin-inline: auto;">Stay updated with the latest trends in 3D cover design, premium packaging innovations, and exclusive offers.</p>
+      <form style="display: flex; gap: 12px; justify-content: center; max-width: 500px; margin: 0 auto;">
+        <input type="email" placeholder="Enter your email address" style="padding: 14px 24px; border-radius: var(--radius-pill); border: none; flex: 1; outline: none; font-family: inherit;">
+        <button type="submit" class="btn btn-accent" style="border: none;">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="color: var(--light); margin-bottom: 20px;">
+            <i class="ph ph-cube text-accent"></i> COVER3D <span>IN INK</span>
+          </a>
+          <p>A premium commercial printing and 3D cover design firm dedicated to producing exceptional physical products that elevate brand identity.</p>
+          <div class="social-icons">
+            <a href="#"><i class="ph ph-facebook-logo"></i></a>
+            <a href="#"><i class="ph ph-instagram-logo"></i></a>
+            <a href="#"><i class="ph ph-linkedin-logo"></i></a>
+            <a href="#"><i class="ph ph-twitter-logo"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#products">Our Products</a></li>
+            <li><a href="#gallery">Project Gallery</a></li>
+            <li><a href="#annual-report">Annual Report 2026</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">iPhone Covers</a></li>
+            <li><a href="#services">Samsung Covers</a></li>
+            <li><a href="#services">Mobile Pouches</a></li>
+            <li><a href="#services">Custom Design</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-links" style="color: #9CA3AF;">
+            <li style="display: flex; gap: 10px;"><i class="ph ph-map-pin" style="color: var(--accent); margin-top: 4px;"></i> 2152 SW IMPORT DR<br>PORT ST. LUCIE, FL 34953</li>
+            <li style="display: flex; gap: 10px;"><i class="ph ph-phone" style="color: var(--accent); margin-top: 4px;"></i> +16469188265</li>
+            <li style="display: flex; gap: 10px;"><i class="ph ph-envelope" style="color: var(--accent); margin-top: 4px;"></i> admin@cover3dinink.com</li>
+          </ul>
+          <div style="margin-top: 20px; border-radius: 8px; overflow: hidden; height: 150px;">
+            <iframe 
+              src="https://maps.google.com/maps?q=2152%20SW%20IMPORT%20DR,%20PORT%20ST.%20LUCIE,%20FL%2034953&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 COVER3D IN INK LLC. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

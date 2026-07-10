@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | COVER3D IN INK LLC</title>
+  <meta name="description" content="Explore our premium printing services including 3D covers, large format printing, and brand identity printing.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <style>
+    .page-header {
+      padding: 150px 0 80px;
+      background: linear-gradient(135deg, var(--dark), #0f172a);
+      color: var(--light);
+      text-align: center;
+    }
+    
+    .service-card-large {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      margin-bottom: 60px;
+      background: var(--light);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    
+    .service-card-large:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+    
+    .service-img-large {
+      flex: 1;
+      height: 400px;
+      background-size: cover;
+      background-position: center;
+    }
+    
+    .service-info-large {
+      flex: 1;
+      padding: 40px;
+    }
+    
+    .service-icon {
+      font-size: 40px;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+    
+    .service-features {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    
+    .service-features li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+    
+    .service-features i {
+      color: var(--accent);
+    }
+    
+    @media (max-width: 992px) {
+      .service-card-large, .service-card-large:nth-child(even) {
+        flex-direction: column;
+      }
+      .service-img-large {
+        width: 100%;
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" style="color: var(--primary);">
+        <i class="ph ph-cube"></i> COVER3D <span>IN INK</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="annual-report-2026.html">Annual Report</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn btn-accent">Request Quote</a>
+      <button class="mobile-menu-btn"><i class="ph ph-list"></i></button>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container animate-fade-up">
+      <h1 class="section-title" style="color: white;">Our Services</h1>
+      <p style="color: #9CA3AF; max-width: 600px; margin: 0 auto; font-size: 1.125rem;">Comprehensive printing and design solutions tailored to elevate your brand's physical presence.</p>
+    </div>
+  </div>
+
+  <section class="section-padding">
+    <div class="container">
+      
+      <!-- Service 1 -->
+      <div class="service-card-large animate-fade-up">
+        <div class="service-img-large" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop');"></div>
+        <div class="service-info-large">
+          <div class="service-icon"><i class="ph ph-cube-transparent"></i></div>
+          <h2 style="margin-bottom: 16px;">3D Cover Printing</h2>
+          <p class="text-muted">Transform ordinary surfaces into tactile experiences. Our advanced 3D cover printing utilizes specialized techniques like spot UV, deep embossing, and lenticular lenses to create covers that jump off the shelf.</p>
+          <ul class="service-features">
+            <li><i class="ph ph-check-circle"></i> Book Covers</li>
+            <li><i class="ph ph-check-circle"></i> Album Covers</li>
+            <li><i class="ph ph-check-circle"></i> Magazine Covers</li>
+            <li><i class="ph ph-check-circle"></i> Specialty Folders</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-card-large animate-fade-up">
+        <div class="service-img-large" style="background-image: url('https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=800&auto=format&fit=crop');"></div>
+        <div class="service-info-large">
+          <div class="service-icon"><i class="ph ph-printer"></i></div>
+          <h2 style="margin-bottom: 16px;">Commercial Printing</h2>
+          <p class="text-muted">High-quality, high-volume printing designed for corporate clients. We handle everything from annual reports and marketing brochures to corporate stationery with flawless color accuracy and precision.</p>
+          <ul class="service-features">
+            <li><i class="ph ph-check-circle"></i> Marketing Materials</li>
+            <li><i class="ph ph-check-circle"></i> Brand Identity</li>
+            <li><i class="ph ph-check-circle"></i> Annual Reports</li>
+            <li><i class="ph ph-check-circle"></i> Direct Mailers</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="service-card-large animate-fade-up">
+        <div class="service-img-large" style="background-image: url('https://images.unsplash.com/photo-1563853155700-1c05d76478d5?q=80&w=800&auto=format&fit=crop');"></div>
+        <div class="service-info-large">
+          <div class="service-icon"><i class="ph ph-package"></i></div>
+          <h2 style="margin-bottom: 16px;">Premium Packaging</h2>
+          <p class="text-muted">Elevate your product presentation with our custom packaging solutions. We design and manufacture rigid boxes, mailers, and specialty enclosures that reflect the premium nature of your brand.</p>
+          <ul class="service-features">
+            <li><i class="ph ph-check-circle"></i> Custom Box Design</li>
+            <li><i class="ph ph-check-circle"></i> Magnetic Enclosures</li>
+            <li><i class="ph ph-check-circle"></i> Retail Packaging</li>
+            <li><i class="ph ph-check-circle"></i> Eco-Friendly Options</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="service-card-large animate-fade-up">
+        <div class="service-img-large" style="background-image: url('https://images.unsplash.com/photo-1588693959306-420d43a75877?q=80&w=800&auto=format&fit=crop');"></div>
+        <div class="service-info-large">
+          <div class="service-icon"><i class="ph ph-arrows-out"></i></div>
+          <h2 style="margin-bottom: 16px;">Large Format Printing</h2>
+          <p class="text-muted">Make a massive impact with our large format printing capabilities. From trade show graphics to architectural signage, we deliver crisp, vibrant prints on a variety of durable materials.</p>
+          <ul class="service-features">
+            <li><i class="ph ph-check-circle"></i> Event Backdrops</li>
+            <li><i class="ph ph-check-circle"></i> Window Graphics</li>
+            <li><i class="ph ph-check-circle"></i> Banners & Signs</li>
+            <li><i class="ph ph-check-circle"></i> Wall Murals</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="service-card-large animate-fade-up">
+        <div class="service-img-large" style="background-image: url('https://images.unsplash.com/photo-1601593346740-925612772716?q=80&w=800&auto=format&fit=crop');"></div>
+        <div class="service-info-large">
+          <div class="service-icon"><i class="ph ph-device-mobile"></i></div>
+          <h2 style="margin-bottom: 16px;">Custom Mobile Covers</h2>
+          <p class="text-muted">Personalized and premium 3D printed phone cases for all major devices, including Apple iPhone and Samsung Galaxy models. Our mobile covers feature unique textures, vibrant colors, and shockproof durability.</p>
+          <ul class="service-features">
+            <li><i class="ph ph-check-circle"></i> Apple iPhone Covers</li>
+            <li><i class="ph ph-check-circle"></i> Samsung Galaxy Covers</li>
+            <li><i class="ph ph-check-circle"></i> High-Resolution Prints</li>
+            <li><i class="ph ph-check-circle"></i> Durable Protection</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section style="padding: 80px 0; background: var(--light); text-align: center;">
+    <div class="container animate-fade-up">
+      <h2 style="margin-bottom: 20px;">Need a Custom Solution?</h2>
+      <p style="color: var(--text-muted); margin-bottom: 30px; max-width: 600px; margin-inline: auto;">Our team of experts can bring even the most complex printing concepts to life. Contact us to discuss your custom project requirements.</p>
+      <a href="contact.html" class="btn btn-primary">Speak to a Specialist</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="color: var(--light); margin-bottom: 20px;">
+            <i class="ph ph-cube text-accent"></i> COVER3D <span>IN INK</span>
+          </a>
+          <p>A premium commercial printing and 3D cover design firm dedicated to producing exceptional physical products that elevate brand identity.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Our Products</a></li>
+            <li><a href="gallery.html">Project Gallery</a></li>
+            <li><a href="annual-report-2026.html">Annual Report 2026</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">3D Cover Printing</a></li>
+            <li><a href="services.html">Commercial Printing</a></li>
+            <li><a href="services.html">Premium Packaging</a></li>
+            <li><a href="services.html">Large Format</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-links" style="color: #9CA3AF;">
+            <li style="display: flex; gap: 10px;"><i class="ph ph-map-pin" style="color: var(--accent); margin-top: 4px;"></i> 2152 SW IMPORT DR<br>PORT ST. LUCIE, FL 34953</li>
+            <li style="display: flex; gap: 10px;"><i class="ph ph-phone" style="color: var(--accent); margin-top: 4px;"></i> +16469188265</li>
+            <li style="display: flex; gap: 10px;"><i class="ph ph-envelope" style="color: var(--accent); margin-top: 4px;"></i> admin@cover3dinink.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 COVER3D IN INK LLC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
